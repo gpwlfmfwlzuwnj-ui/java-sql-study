@@ -1,4 +1,4 @@
-// 계좌 입출금 및 잔액 검증 연습
+// 계좌 입출금 및 잔액 검증 연습하기
 public class AccountPractice {
 
     private String ownerName;
