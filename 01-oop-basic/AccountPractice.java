@@ -1,4 +1,4 @@
-// 계좌 입출금 및 잔액 검증 AI에게 받아 스스로 적어 연습해보기
+// 계좌 입출금 및 잔액 검증 연습
 public class AccountPractice {
 
     private String ownerName;
