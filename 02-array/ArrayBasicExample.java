@@ -1,4 +1,4 @@
-package Ch05;
+package Ch05; //
 
 public class ArrayBasicExample {
 	public static void main(String[] args) {
