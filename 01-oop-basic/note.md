@@ -1,4 +1,4 @@
-AccountPractice.java 공부한 것들 정리
+## AccountPractice.java 공부한 것들 정리
 
 - 날짜: 2026-12-07
 - `public`의 기본 의미: 다른 클래스나 외부에서도 이 클래스나 메서드에 접근할 수 있게 열어두는 접근 제어자라는 점을 익힘 
