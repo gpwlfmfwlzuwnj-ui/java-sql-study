@@ -35,7 +35,7 @@
 
 ---
 
-## 4. 배열 복사 방법 -> System.arraycopy
+## 배열 복사 방법 -> System.arraycopy
 System.arraycopy(oldStrArray, 0, newStrArray, 0, oldStrArray.length);
 oldStrArray뒤의 0은 어디서부터 복사할 것인지 newStrArray뒤의 0은 newStrArray 어디서부터 복사를 붙여넣을건지 뒤의 length는 몇개의 인덱스를 복사할 것인지 확인하는 역할을 수행
 
