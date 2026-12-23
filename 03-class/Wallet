@@ -1,0 +1,29 @@
+package Ch06_Class.문제;
+
+public class Wallet {
+	private static int money = 0;
+	
+	private static Wallet instance = new Wallet();
+	
+	private Wallet() {};
+	
+	public static Wallet getInstance() {
+		return instance;
+	}
+	
+	public int deposit(int amount) {
+		money += amount;
+		return money;
+	}
+	
+	public int checkMoney() {
+		System.out.println("현재 잔액은 : " + money + "원 입니다.");
+		return money;
+	}
+	
+	public static void main(String[] args) {
+		Wallet.getInstance().deposit(5000);
+		Wallet.getInstance().deposit(3000);
+		Wallet.getInstance().checkMoney();
+	}
+}
