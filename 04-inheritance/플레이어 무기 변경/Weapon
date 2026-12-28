@@ -1,0 +1,11 @@
+package Ch07.Ch07_문제.Weapon;
+
+public class Weapon {
+	protected String name;
+	public Weapon(String name) {
+		this.name = name;
+	}
+	public void attack(String nickname) {
+
+	}
+}
